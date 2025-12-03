@@ -1,0 +1,131 @@
+*{
+    margin: 0%;
+    padding: 0%;   
+}
+body{
+    background-color:rgb(17, 17, 31);
+    color: white;
+}
+.aside{
+            width: 7vw;   
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 12%;
+            position: fixed;
+        }
+        .aside img{
+            height: 45px;
+            position: fixed;
+            top: 50px;
+        }
+        .aside a{
+            text-decoration: none;
+            color: white;
+            padding: 25px;
+
+        }
+        .aside i{
+            font-size: 16px;
+            color: grey;
+        }
+        .aside i:hover{
+            color: white;
+        }
+        .con{
+            padding-left:100px;
+        }
+        .head
+        {
+            height: 50px;
+            width:100%;
+            display: flex;
+            padding: 70px 35px 50px 35px;
+        }
+        .head h2{
+            word-spacing: 10px;
+        }
+        #btn{
+            padding-left: 35%;
+        }
+        .btn{
+            font-size: 20px;
+            width: 200px;
+            height: 60px;
+            background:linear-gradient(to right,rgb(33, 33, 211) 65%,rgb(241, 33, 189));
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            border: none;
+            margin-right: 10px;
+        }
+        .btn a{
+            text-decoration: none;
+            color: white;
+        }
+        hr{
+            margin:0px 70px;
+        }
+        .content{
+            padding: 30px;
+            height: 200px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .profile{
+            display: flex;
+            padding: 30px;
+        }
+        .profile img{
+            height: 100px;
+            width: 100px;
+            margin-left: 30px;
+            border: 1px solid white;
+            border-radius: 50%;
+        }
+        .i{
+            height: 100px;
+            width: 100px;
+            margin-left: 30px;
+            border: 1px solid white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 50px;
+        }
+        img:hover{
+            transform: scale(1.3);
+        }
+        .i:hover{
+            transform: scale(1.3);
+        }
+        .about{
+            height: 200px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .a{
+            width: 150px;
+            height: 100px;
+            padding: 35px;
+        }
+        .a h4{
+            color: grey;
+            padding-top:20px ;
+        }
+        .icon{
+            font-size: 25px;
+            padding-top: 20px;
+        }
+        footer{
+            height: 50px;
+            padding: 5px;
+            text-align: center;
+            font-size: 20px;
+        }
+        #p i{
+            color: white;
+        }

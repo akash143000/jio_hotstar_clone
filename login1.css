@@ -1,0 +1,96 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    color: white;
+}
+body{
+    background-color: rgb(4, 4, 80);
+}
+#profile{
+    display: flex;
+}
+    .aside{
+            width: 7vw;   
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 12%;
+            position: fixed;
+        }
+        .aside img{
+            height: 45px;
+            position: fixed;
+            top: 50px;
+        }
+        .aside a{
+            text-decoration: none;
+            color: white;
+            padding: 25px;
+
+        }
+        .aside i{
+            font-size: 16px;
+            color: grey;
+        }
+        .login{
+            height: 400px;
+            width: 600px;
+            padding: 20px;
+            position:absolute;
+            top: 22%;
+            left: 30%;
+        }
+        .login img{
+            width: 300px;
+            height: 130px;
+            padding: 0px 0px 20px 140px;
+        }
+        .login h2{
+            font-size: 25px;
+            word-spacing:15px;
+            letter-spacing: 2px;
+            text-align: center;
+            padding: 0px 0px 10px 0px;
+        }
+        .login p{
+            font-size: 20px;
+            opacity: 0.6;
+            padding: 10px;
+        }
+        .login button{
+            width: 400px;
+            height: 55px;
+            font-size: 20px;
+            background:linear-gradient(to right,rgb(33, 33, 211) 65%,rgb(241, 33, 189));
+            border-radius: 10px;
+            border:none;
+            margin:20px 0px 0px 90px;
+            cursor: pointer;
+        }
+        .login button a{
+            text-decoration:none ;
+        }
+        #btn{
+            font-size: 20px;
+            width: 300px;
+            height: 60px;
+            background:linear-gradient(to right,rgb(33, 33, 211) 65%,rgb(241, 33, 189));
+            color: white;
+            position: fixed;
+            top: 10%;
+            left: 70%;
+            border-radius: 10px;
+            border: 1px solid white;
+            cursor: pointer;
+            border: none;
+        }
+        #btn i{
+            color: white;
+            font-size: 20px;
+            padding-right:10px;
+        }
+        #btn:hover{
+            transform: scale(1.05);
+            box-shadow:10px 5px 50px white;
+        }

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .movie-slider {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  border-radius: 10px;
+}
+
+.movie-track {
+  display: inline-flex;
+  animation: slide 15s linear infinite;
+}
+
+.movie-track img {
+  width: 200px;
+  height: 300px;
+  margin: 0 10px;
+  border-radius: 10px;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="movie-slider">
+    <div class="movie-track">
+      <img src="./1711159622538-v.jpg" alt="">
+      <img src="./1711159622538-v.jpg" alt="">
+      <img src="./1711159622538-v.jpg" alt="">
+      <img src="./1711159622538-v.jpg" alt="">
+      <img src="./1711159622538-v.jpg" alt="">
+    </div>
+  </div>
+
+</body>
+</html>

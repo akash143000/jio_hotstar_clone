@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>login</title>
+    <link rel="stylesheet" href="login2.css">
+</head>
+<body>
+    <div class="aside">
+            <img src="./logo.png" alt="">
+            <a href=""><i class="fa-solid fa-house"></i></a>
+            <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href=""><i class="fa-solid fa-tv"></i></a>
+            <a href=""><i class="fa-solid fa-person-running"></i></a>
+            <a href=""><i class="fa-solid fa-video"></i></a>
+            <a href=""><i class="fa-solid fa-circle-user"></i></a>
+    </div>
+    <div class="box">
+        <div class="title">
+            <h3>Login or Sign up to continue</h3>
+            <h3 id="scan">Scan QR code or enter phone number to login</h3>
+        </div>
+        <div class="con">
+            <div class="qrcode">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.hotstar.com/in/home" alt="">
+                    <h1>Use Camera App to Scan QR</h1>
+                    <h3>click on the link generated to redirect to <br>JioHotstar mobile app</h3>
+            </div>
+            <div class="in">
+                <div class="input">
+                    <input type="text" value="+91" disabled id="code">
+                    <input type="tel" maxlength="10" pattern="[0-9]{10}" id="num" required><br><br>
+                </div>
+                <div class="btn">
+                    <button id="submit"><a href="./home.html">Login In</a></button>
+                    <p>Having trouble logging in?<a href="https://help.hotstar.com/in/en/support/search?term=login">Get Help</a></p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
